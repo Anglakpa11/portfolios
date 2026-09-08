@@ -1,6 +1,6 @@
 export const PORTFOLIO_DATA = {
   hero: {
-    title: "UI/UX DESIGNER",
+    title: "Product Designer",
     subtitle: [
       "We approach design by first observing the product, the context, and how things actually work.",
       "Design decisions come later. Understanding comes first."
