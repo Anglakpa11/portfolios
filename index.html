@@ -1,896 +1,103 @@
 <!DOCTYPE html>
 <html lang="en">
-    <meta name="robots" content="index, follow">
-
-    <meta name="description" content="Hire a professional UI UX designer in Nepal. Portfolio, case studies, and freelance services available.">
-
-    <meta name="google-site-verification" content="c7Pb2vGDHgJcVgwAWxX9m73tzzAIhtA-Rv1UZLw87C0" />
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-536VQ3FMP5"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-536VQ3FMP5');
-</script>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ang Lakpa Sherpa - UI/UX Designer Portfolio</title>
-     <link rel="icon" type="svg" href="Asset 1.svg" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="description" content="Neplay OTT case study by Ang Lakpa Sherpa.">
+    <title>Neplay OTT | Case Study</title>
+    <link rel="icon" type="image/svg+xml" href="Asset 1.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <style>
-        :root {
-            --primary-color: #fe0950;
-            --dark-bg: #121212;
-            --card-bg: #1f1f1f;
-            --section-bg: #222;
-            --text-light: #ccc;
-            --text-dark: #aaa;
-            --sidebar-width: 280px;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: var(--dark-bg);
-            color: white;
-            min-height: 100vh;
-            overflow-x: hidden;
-        }
-
-        .container {
-            display: flex;
-            flex-direction: column;
-        }
-
-        /* Sidebar */
-        .sidebar {
-            position: fixed;
-            height: 100vh;
-            width: var(--sidebar-width);
-            background-color: var(--card-bg);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            padding: 20px;
-            z-index: 1000;
-            overflow-y: auto;
-        }
-
-        .profile img {
-            width: 170px;
-            border-radius: 50%;
-            border: 4px solid #444;
-            object-fit: cover;
-            margin-bottom: 20px;
-        }
-
-        nav ul {
-            list-style: none;
-            width: 100%;
-        }
-
-        nav ul li {
-            display: flex;
-            align-items: center;
-            padding: 12px 20px;
-            color: var(--text-light);
-            cursor: pointer;
-            font-weight: bold;
-            transition: all 0.3s ease;
-        }
-
-        nav ul li:hover,
-        nav ul li.active {
-            color: var(--primary-color);
-            background: rgba(254, 9, 80, 0.1);
-        }
-
-        nav ul li i {
-            width: 18px;
-            margin-right: 12px;
-            font-size: 18px;
-        }
-
-        .socials {
-            margin-top: auto;
-            text-align: center;
-            width: 100%;
-        }
-
-        .socials p {
-            text-align: left;
-            font-weight: bold;
-            font-size: 14px;
-            margin-bottom: 10px;
-        }
-
-        .socials hr {
-            margin: 20px 0;
-            width: 100%;
-            border-color: #444;
-        }
-
-        .media {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-        }
-
-        .media li {
-            list-style: none;
-        }
-
-        .media a {
-            color: var(--text-light);
-            font-size: 20px;
-            transition: color 0.3s ease;
-        }
-
-        .media a:hover {
-            color: var(--primary-color);
-        }
-
-        /* Main Content */
-        .main-content {
-            margin-left: var(--sidebar-width);
-            padding: 40px;
-            background-color: #282828;
-            min-height: 100vh;
-        }
-
-        .section {
-            padding: 60px 0;
-        }
-
-        .section-header {
-            text-align: center;
-            margin-bottom: 40px;
-        }
-
-        .section-label {
-            color: var(--primary-color);
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            font-weight: bold;
-            font-size: 14px;
-            margin-bottom: 10px;
-        }
-
-        .section-title {
-            font-size: 36px;
-            font-weight: bold;
-            margin: 10px 0;
-        }
-
-        .section-subtitle {
-            font-size: 18px;
-            color: var(--text-dark);
-            max-width: 600px;
-            margin: 0 auto;
-            line-height: 1.6;
-        }
-
-        /* Hero Section */
-        .hero {
-            padding-top: 5%;
-        }
-
-        .hero h4 {
-            font-size: 25px;
-            color: var(--text-light);
-            letter-spacing: 1px;
-            margin-bottom: 15px;
-        }
-
-        .hero h1 {
-            font-size: 48px;
-            font-weight: bold;
-            margin: 10px 0;
-        }
-
-        .hero h2 {
-            font-size: 32px;
-            font-weight: bold;
-            margin-bottom: 20px;
-        }
-
-        .hero span {
-            color: var(--primary-color);
-        }
-
-        .hero p {
-            font-size: 18px;
-            color: var(--text-dark);
-            margin-top: 20px;
-            line-height: 1.6;
-            max-width: 500px;
-        }
-
-        .btn {
-            background-color: var(--primary-color);
-            color: white;
-            border: none;
-            padding: 15px 30px;
-            border-radius: 30px;
-            font-size: 16px;
-            font-weight: bold;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            display: inline-block;
-            margin-top: 30px;
-        }
-
-        .btn:hover {
-            background-color: #c00a42;
-            transform: translateY(-3px);
-            box-shadow: 0 5px 15px rgba(254, 9, 80, 0.3);
-        }
-
-        /* Features */
-        .features-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-            margin-top: 40px;
-        }
-
-        .card {
-            background-color: var(--section-bg);
-            padding: 30px;
-            border-radius: 15px;
-            border-bottom: 3px solid var(--primary-color);
-            border-right: 3px solid var(--primary-color);
-            transition: all 0.3s ease;
-        }
-
-        .card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
-        }
-
-        .card h2 {
-            font-size: 24px;
-            margin-bottom: 15px;
-        }
-
-        .card .number {
-            color: var(--primary-color);
-            font-size: 20px;
-            margin-right: 5px;
-        }
-
-        /* Portfolio */
-        .portfolio-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 30px;
-            margin-top: 40px;
-        }
-
-        .portfolio-item {
-            border-radius: 15px;
-            overflow: hidden;
-            position: relative;
-            transition: all 0.3s ease;
-        }
-
-        .portfolio-item img {
-            width: 100%;
-            height: 250px;
-            object-fit: cover;
-            display: block;
-            transition: transform 0.5s ease;
-        }
-
-        .portfolio-item:hover img {
-            transform: scale(1.05);
-        }
-
-        .portfolio-info {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            background: rgba(0, 0, 0, 0.7);
-            padding: 20px;
-            transform: translateY(100%);
-            transition: transform 0.3s ease;
-        }
-
-        .portfolio-item:hover .portfolio-info {
-            transform: translateY(0);
-        }
-
-        /* Education & Experience */
-        .education-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-            margin-top: 40px;
-        }
-
-        .experience-container {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 40px;
-            margin-top: 40px;
-            align-items: center;
-        }
-
-        .experience-img {
-            width: 100%;
-            border-radius: 15px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
-        }
-
-        /* Contact Section */
-        .contact-form-container {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 50px;
-            align-items: start;
-            margin-top: 40px;
-        }
-
-        .contact-left h2 {
-            font-size: 36px;
-            margin-bottom: 15px;
-        }
-
-        .contact-left p {
-            font-size: 18px;
-            color: var(--text-dark);
-            line-height: 1.6;
-            max-width: 400px;
-        }
-
-        .form-group {
-            margin-bottom: 20px;
-        }
-
-        input,
-        textarea {
-            width: 100%;
-            padding: 15px;
-            border: 1px solid #444;
-            border-radius: 6px;
-            background-color: #222;
-            color: white;
-            font-size: 16px;
-            transition: all 0.3s ease;
-        }
-
-        input:focus,
-        textarea:focus {
-            outline: none;
-            border-color: var(--primary-color);
-            box-shadow: 0 0 0 2px rgba(254, 9, 80, 0.2);
-        }
-
-        textarea {
-            min-height: 150px;
-            resize: vertical;
-        }
-
-        .contact-btn {
-            width: 100%;
-            padding: 15px;
-            background: var(--primary-color);
-            border: none;
-            border-radius: 6px;
-            font-size: 18px;
-            font-weight: bold;
-            cursor: pointer;
-            color: white;
-            transition: 0.3s;
-        }
-
-        .contact-btn:hover {
-            background: #c00a42;
-            transform: translateY(-3px);
-            box-shadow: 0 5px 15px rgba(254, 9, 80, 0.3);
-        }
-
-        /* Footer */
-        .footer {
-            background-color: #121212;
-            padding: 60px 0 30px;
-            margin-top: 60px;
-        }
-
-        .footer-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 30px;
-        }
-
-        .footer-column h4 {
-            margin-bottom: 20px;
-            font-size: 20px;
-        }
-
-        .footer-links {
-            list-style: none;
-        }
-
-        .footer-links li {
-            margin-bottom: 10px;
-        }
-
-        .footer-links a {
-            color: var(--text-dark);
-            text-decoration: none;
-            transition: color 0.3s ease;
-        }
-
-        .footer-links a:hover {
-            color: var(--primary-color);
-        }
-
-        .contact-info {
-            display: flex;
-            align-items: center;
-            margin-bottom: 15px;
-        }
-
-        .contact-info i {
-            margin-right: 15px;
-            color: var(--primary-color);
-            font-size: 20px;
-        }
-
-        .copyright {
-            text-align: center;
-            margin-top: 50px;
-            color: var(--text-dark);
-            padding-top: 20px;
-            border-top: 1px solid #333;
-        }
-
-        /* Responsive */
-        @media (max-width: 992px) {
-            .sidebar {
-                width: 70px;
-                padding: 15px 5px;
-            }
-
-            .profile img {
-                width: 50px;
-                border-width: 2px;
-            }
-
-            nav ul li span {
-                display: none;
-            }
-
-            nav ul li i {
-                margin-right: 0;
-                font-size: 20px;
-            }
-
-            .socials p,
-            .socials hr {
-                display: none;
-            }
-
-            .media {
-                flex-direction: column;
-                gap: 10px;
-            }
-
-            .main-content {
-                margin-left: 70px;
-            }
-
-            .hero h1 {
-                font-size: 36px;
-            }
-
-            .hero h2 {
-                font-size: 24px;
-            }
-        }
-
-        a {
-            text-decoration: none;
-            color: inherit;
-        }
-
-        @media (max-width: 768px) {
-            .sidebar {
-                width: 100%;
-                height: auto;
-                position: relative;
-                padding: 15px;
-            }
-
-            .profile {
-                display: flex;
-                align-items: center;
-                gap: 20px;
-            }
-
-            .profile img {
-                width: 70px;
-                margin-bottom: 0;
-            }
-
-            nav ul {
-                display: flex;
-                flex-wrap: wrap;
-                justify-content: center;
-            }
-
-            nav ul li {
-                padding: 10px;
-            }
-
-            .socials {
-                display: none;
-            }
-
-            .main-content {
-                margin-left: 0;
-                padding: 20px;
-            }
-
-            .section {
-                padding: 40px 0;
-            }
-
-            .section-title {
-                font-size: 28px;
-            }
-
-            .portfolio-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .experience-container,
-            .contact-form-container {
-                grid-template-columns: 1fr;
-            }
-
-            .experience-img {
-                max-width: 100%;
-            }
-
-            .form-row {
-                flex-direction: column;
-                gap: 0;
-            }
+        :root { --ink: #111111; --paper: #f5f4f0; --muted: #74736e; --lime: #d6ff54; --line: #d9d8d2; }
+        * { box-sizing: border-box; margin: 0; }
+        html { scroll-behavior: smooth; }
+        body { background: var(--paper); color: var(--ink); font-family: 'DM Sans', sans-serif; }
+        a { color: inherit; text-decoration: none; }
+        .nav { align-items: center; display: flex; justify-content: space-between; left: 0; padding: 22px 6.8%; position: absolute; top: 0; width: 100%; z-index: 2; }
+        .wordmark { align-items: center; display: flex; font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 700; gap: 10px; }
+        .mark { background: var(--lime); display: inline-block; height: 25px; transform: rotate(45deg); width: 25px; }
+        .nav-links { display: flex; gap: 32px; font-size: 13px; }
+        .nav-links a:hover { color: #779800; }
+        .nav-cta { border: 1px solid var(--ink); padding: 12px 18px; }
+        .hero { background: var(--ink); color: white; min-height: 92vh; padding: 180px 12% 100px 6.8%; position: relative; }
+        .eyebrow, .label { color: var(--lime); font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+        .hero h1 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(54px, 8.6vw, 132px); letter-spacing: -.06em; line-height: .91; margin: 34px 0; max-width: 980px; }
+        .hero-copy { color: #b3b3ae; font-size: 16px; line-height: 1.55; max-width: 480px; }
+        .hero-meta { display: flex; gap: 44px; margin-top: 72px; }
+        .hero-meta span { color: #777773; display: block; font-size: 11px; margin-bottom: 8px; text-transform: uppercase; }
+        .hero-meta strong { font-size: 15px; font-weight: 500; }
+        .side-dots { display: flex; flex-direction: column; gap: 12px; position: absolute; right: 3.5%; top: 42%; }
+        .side-dots i { background: #696966; display: block; height: 3px; width: 14px; }
+        .side-dots i:first-child { background: var(--lime); }
+        .section { padding: 110px 6.8%; }
+        .section.dark { background: var(--ink); color: white; }
+        .split { display: grid; gap: 8%; grid-template-columns: 27% 1fr; }
+        .section-index { font-size: 13px; font-weight: 700; }
+        .section-index span { display: block; font-weight: 400; margin-top: 20px; max-width: 140px; }
+        .section h2 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(36px, 4.4vw, 68px); letter-spacing: -.055em; line-height: .98; max-width: 720px; }
+        .intro { color: var(--muted); font-size: 17px; line-height: 1.5; margin-top: 30px; max-width: 710px; }
+        .dark .intro { color: #a4a49f; }
+        .list-grid { border-top: 1px solid currentColor; display: grid; gap: 0 34px; grid-template-columns: repeat(2, 1fr); margin-top: 50px; }
+        .list-item { border-bottom: 1px solid rgba(127,127,120,.3); padding: 25px 0; }
+        .list-item h3 { font-size: 18px; margin-bottom: 8px; }
+        .list-item p { color: var(--muted); font-size: 14px; line-height: 1.5; }
+        .dark .list-item p { color: #a4a49f; }
+        .feature-list { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 55px; }
+        .feature-list div { border-left: 1px solid #4b4b47; padding: 20px 26px; }
+        .feature-list div:first-child { border-left: 0; padding-left: 0; }
+        .feature-list h3 { font-size: 17px; margin-bottom: 10px; }
+        .feature-list p { color: #a4a49f; font-size: 14px; line-height: 1.5; }
+        .media { margin: 70px auto 0; max-width: 1140px; }
+        .media img { display: block; height: 520px; object-fit: cover; width: 100%; }
+        .media.duo { display: grid; gap: 20px; grid-template-columns: 1fr 1fr; }
+        .media.duo img { height: 420px; }
+        .caption { color: var(--muted); font-size: 12px; margin-top: 14px; }
+        .outcome { background: var(--lime); padding: 110px 6.8%; }
+        .outcome h2 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(42px, 6vw, 90px); letter-spacing: -.06em; line-height: .92; max-width: 800px; }
+        .outcome p { font-size: 18px; line-height: 1.5; margin-top: 28px; max-width: 560px; }
+        footer { background: var(--ink); color: white; display: flex; justify-content: space-between; padding: 36px 6.8%; }
+        footer small { color: #888883; }
+        @media (max-width: 700px) {
+            .nav { padding: 18px 6%; }.nav-links { display: none; }.nav-cta { padding: 9px 12px; }
+            .hero { min-height: 760px; padding: 150px 6% 70px; }.hero h1 { font-size: 62px; }.hero-meta { gap: 22px; margin-top: 55px; }
+            .section, .outcome { padding: 72px 6%; }.split { display: block; }.section-index { margin-bottom: 48px; }.section-index span { margin-top: 10px; }
+            .list-grid, .feature-list, .media.duo { grid-template-columns: 1fr; }.feature-list div, .feature-list div:first-child { border-left: 0; border-top: 1px solid #4b4b47; padding: 20px 0; }
+            .media { margin-top: 45px; }.media img, .media.duo img { height: 300px; }.intro { font-size: 15px; } footer { display: block; } footer small { display: block; margin-top: 14px; }
         }
     </style>
 </head>
-
 <body>
-    <div class="container">
-        <!-- Sidebar -->
-        <aside class="sidebar">
-            <div class="profile">
-                <img src="anglakpa.JPG" alt="Ang Lakpa Sherpa">
-            </div>
+    <nav class="nav">
+        <a class="wordmark" href="#top"><i class="mark"></i> Neplay</a>
+        <div class="nav-links"><a href="#problems">Problems</a><a href="#features">Features</a><a href="#process">Process</a></div>
+        <a class="nav-cta" href="mailto:anglakpa11@gmail.com">Let's collaborate ↗</a>
+    </nav>
 
-            <nav>
-                <ul>
-                    <li class="active"><a href="#home"><i class="fas fa-home"></i> <span>Home</span></a></li>
-                    <li><a href="#Features"><i class="fas fa-briefcase"></i> <span>Features</span></a></li>
-                    <li><a href="#portfolio"><i class="fas fa-layer-group"></i> <span>Portfolio</span></a></li>
-                    <li><a href="#Education"><i class="fas fa-file-alt"></i> <span>Education</span></a></li>
-                    <li><a href="#Contact"><i class="fas fa-phone"></i> <span>Contact</span></a></li>
-                </ul>
-            </nav>
+    <header class="hero" id="top">
+        <div class="eyebrow">OTT platform · UX/UI case study</div>
+        <h1>Making streaming<br>feel effortless.</h1>
+        <p class="hero-copy">A focused OTT experience designed to help people discover content, resume watching, and subscribe with less friction.</p>
+        <div class="hero-meta"><div><span>Role</span><strong>UI/UX Designer</strong></div><div><span>Platform</span><strong>Mobile & web</strong></div><div><span>Focus</span><strong>Discovery · Playback</strong></div></div>
+        <div class="side-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </header>
 
-            <div class="socials">
-                <hr>
-                <p>Find With Me</p>
-                <ul class="media">
-                    <li><a href="https://www.instagram.com/ang_graphite/"><i class="fab fa-instagram"></i></a></li>
-                    <li><a href="https://www.linkedin.com/in/ang-lakpa-sherpa-4a50202b3/"><i class="fab fa-linkedin-in"></i></a>
-                    </li>
-                    <li><a href="https://www.facebook.com/AanglakpaS"><i class="fab fa-facebook-f"></i></a></li>
-                </ul>
-            </div>
-        </aside>
+    <main>
+        <section class="section" id="problems"><div class="split"><div class="section-index">[01]<span>Problems</span></div><div><h2>Finding something to watch should never feel like work.</h2><p class="intro">Neplay needed a clearer way to organize a growing content library and guide users from discovery to playback and payment.</p><div class="list-grid"><article class="list-item"><h3>Content discovery</h3><p>Make relevant movies and shows easier to find through clear sections.</p></article><article class="list-item"><h3>Continue watching</h3><p>Bring unfinished movies and episodes back within one tap.</p></article><article class="list-item"><h3>Subscription & payment</h3><p>Create a simple journey with familiar eSewa and Khalti payments.</p></article><article class="list-item"><h3>Navigation</h3><p>Reduce confusion between home, search, library, and profile.</p></article></div></div></div></section>
 
-        <!-- Main Content -->
-        <main class="main-content">
-            <!-- Hero Section -->
-            <section id="home" class="hero">
-                <h4>HELLO</h4>
-                <h1>I'm Ang Lakpa Sherpa</h1>
-                <h2>A <span>UI/UX designer</span></h2>
-                <p>
-                    A passionate UI/UX designer and art enthusiast.
-                    I create clean, user-centered digital experiences that blend functionality with aesthetics. With a growing
-                    portfolio of design projects and a solid understanding of user research, wireframing, and visual design, I
-                    strive to design interfaces that are both intuitive and visually engaging. My journey reflects continuous
-                    learning, creative exploration, and a commitment to solving real-world problems through design.
-                </p>
-                <a href="https://www.behance.net/anglakpasherpa" target="_blank">
-                    <button class="btn">
-                        View Portfolio <i class="fas fa-arrow-right"></i>
-                    </button>
-                </a>
-            </section>
+        <section class="section dark"><div class="split"><div class="section-index">[02]<span>Goals</span></div><div><h2>A simpler path from browse to play.</h2><p class="intro">The design focused on making the platform feel organized, familiar, and quick to use for both new and returning viewers.</p><div class="feature-list"><div><h3>01 / Discover</h3><p>Organize the home screen around trending, recommended, genres, and popular content.</p></div><div><h3>02 / Resume</h3><p>Keep Continue Watching and My List visible so returning users can pick up quickly.</p></div><div><h3>03 / Subscribe</h3><p>Explain plans clearly and connect payment to local methods without extra steps.</p></div></div></div></div></section>
 
-            <!-- Features Section -->
-            <section id="Features" class="section">
-                <div class="features-grid">
-                    <div class="card">
-                        <h2><span class="number">01.</span>Success Architects</h2>
-                        <p>Gained an understanding of how design supports business goals. Practiced creating clean and functional
-                            layouts for consulting and service-based websites.</p>
-                    </div>
-                    <div class="card">
-                        <h2><span class="number">02.</span>UI/Visual Design</h2>
-                        <p>Building Interface Design Skills
-                            Created simple, clean UI designs for web and mobile screens using Figma. Focused on colors, fonts,
-                            spacing, and consistency to build strong visual foundations.</p>
-                    </div>
-                    <div class="card">
-                        <h2><span class="number">03.</span>User Experience</h2>
-                        <p>Learned to create wireframes and basic user flows. Studied how users interact with digital products and
-                            practiced making designs more intuitive and easy to use.</p>
-                    </div>
-                    <div class="card">
-                        <h2><span class="number">04.</span>Creative Solutions</h2>
-                        <p>Exploring Design Thinking
-                            Practiced solving design problems creatively through personal projects and challenges. Used feedback and
-                            iteration to improve my work step by step.</p>
-                    </div>
-                    <div class="card">
-                        <h2><span class="number">05.</span>Innovative Design</h2>
-                        <p>Experimenting with New Ideas
-                            Explored modern design styles and trends. Tried out components like dark mode, neumorphism, and
-                            card-based layouts in beginner UI design projects.</p>
-                    </div>
-                    <div class="card">
-                        <h2><span class="number">06.</span>Strategic Development</h2>
-                        <p>Started understanding the importance of structure and hierarchy in design. Practiced organizing content
-                            and layouts to guide users through a product smoothly.</p>
-                    </div>
-                </div>
-            </section>
+        <section class="section" id="features"><div class="split"><div class="section-index">[03]<span>UX features</span></div><div><h2>Every screen has one clear next step.</h2><p class="intro">The experience brings the essential OTT behaviors together in a consistent system.</p><div class="list-grid"><article class="list-item"><h3>Continue Watching + My List</h3><p>Progress indicators and saved content help users return to what matters.</p></article><article class="list-item"><h3>Search + trending content</h3><p>Fast search works alongside curated content for browsing without overload.</p></article><article class="list-item"><h3>Player preferences</h3><p>Subtitle, audio, fullscreen, and episode controls stay close at hand.</p></article><article class="list-item"><h3>Parental controls</h3><p>Profiles and restrictions make shared viewing more manageable.</p></article></div></div></div></section>
 
-            <!-- Portfolio Section -->
-            <section id="portfolio" class="section">
-                <div class="section-header">
-                    <div class="section-label">LATEST PORTFOLIO</div>
-                    <h3 class="section-title">Transforming Ideas into Exceptional</h3>
-                    <p class="section-subtitle">
-                        UI/UX designers craft user-friendly digital experiences by designing intuitive interfaces
-                        that enhance usability, accessibility, and engagement. We combine creativity with user
-                        research to solve problems and improve interactions between users and digital products.
-                    </p>
-                </div>
+        <section class="section dark" id="process"><div class="split"><div class="section-index">[04]<span>Wireframes</span></div><div><h2>Structure before styling.</h2><p class="intro">Wireframes established the information hierarchy across Home, Search, Content Details, Video Player, My List, Subscription, Payment, and Settings.</p><div class="media"><img src="News app copy.jpg" alt="Mobile interface reference for the Neplay wireframe direction"><p class="caption">Early mobile interface exploration: content hierarchy, scanning, and card-based discovery.</p></div></div></div></section>
 
-                <div class="portfolio-grid">
-                    <!-- Item 1 -->
-                    <div class="portfolio-item">
-                        <a href="https://www.behance.net/gallery/240889469/learning-institution-website"
-                            target="_blank">
-                            <img src="soc mockups.png" alt="institution design">
-                        </a>
-                        <div class="portfolio-info">
-                            <h3>Institution design</h3>
-                            <p>UI/UX Design</p>
-                        </div>
-                    </div>
+        <section class="section"><div class="split"><div class="section-index">[05]<span>Final UI</span></div><div><h2>A visual system built for watching.</h2><p class="intro">The final UI turns the wireframes into a focused viewing experience with clear content cards, strong hierarchy, and low-friction controls.</p><div class="media duo"><img src="ui ecommerce.png" alt="Neplay content card interface direction"><img src="zav.png" alt="Neplay responsive interface direction"></div><p class="caption">Final direction: content-led cards, simple actions, and a consistent responsive language.</p></div></div></section>
 
-                    <!-- Item 1 -->
-                    <div class="portfolio-item">
-                        <a href="https://www.behance.net/gallery/230453605/Ecommerce-ui-Design-for-mobile-and-Desktop"
-                            target="_blank">
-                            <img src="ecommerce.jpg" alt="E-commerce UI Design Project">
-                        </a>
-                        <div class="portfolio-info">
-                            <h3>E-commerce UI Design (Mobile & Desktop)</h3>
-                            <p>UI/UX Design</p>
-                        </div>
-                    </div>
+        <section class="outcome"><div class="label">[06] Outcome</div><h2>Less searching.<br>More watching.</h2><p>Neplay becomes easier to explore, easier to return to, and easier to subscribe to. The outcome is a streamlined OTT journey across discovery, playback, library, and payment.</p></section>
 
-                    <!-- Item 2 -->
-                    <div class="portfolio-item">
-                        <a href="https://www.behance.net/gallery/230456311/News-apps-design" target="_blank">
-                            <img src="News app copy.jpg" alt="News Mobile App UI Design">
-                        </a>
-                        <div class="portfolio-info">
-                            <h3>Mobile News App</h3>
-                            <p>UI/UX Design</p>
-                        </div>
-                    </div>
-
-                    <!-- Item 3 -->
-                    <div class="portfolio-item">
-                        <a href="https://www.behance.net/gallery/231456319/real-estate-website" target="_blank">
-                            <img src="zav.png" alt="Real Estate Website Design">
-                        </a>
-                        <div class="portfolio-info">
-                            <h3>Real Estate Website</h3>
-                            <p>UI/UX Design</p>
-                        </div>
-                    </div>
-
-                    <!-- Item 4 -->
-                    <div class="portfolio-item">
-                        <a href="https://www.behance.net/gallery/235143029/Parallel-Effect" target="_blank">
-                            <img src="ui ecommerce.png" alt="Car Website With Parallax Effect">
-                        </a>
-                        <div class="portfolio-info">
-                            <h3>Car Website</h3>
-                            <p>UI/UX Design with Parallax Effect</p>
-                        </div>
-                    </div>
-
-                    <!-- Item 5 -->
-                    <div class="portfolio-item">
-                        <a href="https://www.behance.net/gallery/230463201/Education-Consultant-Ui-design" target="_blank">
-                            <img src="consultancy.png" alt="Education Consultant Web UI Design">
-                        </a>
-                        <div class="portfolio-info">
-                            <h3>Education Institution UI Design</h3>
-                            <p>UI/UX Design</p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Education Section -->
-            <section id="Education" class="section">
-                <div class="section-header">
-                    <div class="section-label">EDUCATION & EXPERIENCE</div>
-                    <h3 class="section-title">Empowering Creativity through</h3>
-                    <p class="section-subtitle">
-                        UI/UX design focuses on creating seamless, engaging, and accessible digital experiences.
-                        With a strong foundation in user research and visual design, I craft intuitive interfaces
-                        that solve real-world problems and enhance user satisfaction.
-                    </p>
-                </div>
-
-                <h4>Education</h4>
-                <div class="education-grid">
-                    <div class="card">
-                        <h2>Secondary Education Examination (SEE)</h2>
-                        <p>East-Pole Higher Secondary School, Nepal (2018)<br>
-                            Affiliated to National Examination Board (NEB)</p>
-                    </div>
-
-                    <div class="card">
-                        <h2>Higher Secondary Education</h2>
-                        <p>Trinity International College, Nepal(2020)<br>
-                            Affiliated to National Examination Board (NEB)</p>
-                    </div>
-
-                    <div class="card">
-                        <h2>Bachelor's Degree (Ongoing)</h2>
-                        <p>Thames International College, Nepal<br>
-                            Affiliated to Tribhuvan University (TU)<br>
-                            Bachelor of Information Management (BIM)</p>
-                    </div>
-                </div>
-
-                <h4 style="margin-top: 40px;">Experience</h4>
-                <div class="experience-container">
-                    <div class="card">
-                        <div class="section-label">2025</div>
-                        <h3>UI/UX Designer Internship</h3>
-                        <p>
-                            Completed a 3-month UI/UX internship at Krezona Technology, working on Edtraa (e-learning), Neplay (OTT), and Jungle (dating). Designed responsive user interfaces, built reusable components and design systems, conducted user research, and turned wireframes into clean high-fidelity prototypes optimized for mobile and web experiences.
-                        </p>
-                    </div>
-                </div>
-                    <div class="card">
-                        <div class="section-label">2024-present</div>
-                        <h3>UI/UX Designer</h3>
-                        <p>
-                            Designed and prototyped responsive user interfaces using Figma, focusing on user-centered design principles to enhance usability and overall experience. Developed reusable components, design systems, and style guides to maintain consistency across projects. Conducted user research, created wireframes, and transformed them into polished high-fidelity designs for both mobile and web platforms.
-                        </p>
-                    </div>
-
-                    
-            </section>
-
-            <!-- Contact Section -->
-            <section id="Contact" class="section">
-                <div class="section-header">
-                    <div class="section-label">GET IN TOUCH</div>
-                    <h3 class="section-title"></h3>
-                    <p class="section-subtitle">
-                        Have a project idea, or just want to say hello?  
-                        Drop a message. I usually reply within a few hours.
-                    </p>
-                </div>
-
-                <div class="contact-form-container">
-                    <div class="contact-left">
-                        <h2>Contact <span style="color: var(--primary-color);">Me</span></h2>
-                        <p>
-                            I'm always interested in new opportunities, collaborations, and interesting projects. 
-                            Let's discuss how we can work together to create something amazing.
-                        </p>
-                    </div>
-
-                    <div class="contact-right">
-                        <form action="https://api.web3forms.com/submit" method="POST">
-                            <input type="hidden" name="access_key" value="9c6d6d05-2c38-4dc8-ad62-4f046febb573">
-                            
-                            <div class="form-group">
-                                <input type="text" name="name" placeholder="Your Name" required>
-                            </div>
-
-                            <div class="form-group">
-                                <input type="email" name="email" placeholder="Your Email" required>
-                            </div>
-
-                            <div class="form-group">
-                                <textarea name="message" placeholder="Your Message" required></textarea>
-                            </div>
-
-                            <button type="submit" class="contact-btn">Send Message</button>
-                        </form>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Footer -->
-            <footer class="footer">
-                <div class="footer-grid">
-                    <div class="footer-column">
-                        <h4>Ang Lakpa Sherpa</h4>
-                        <p>A passionate UI/UX designer creating clean, user-centered digital experiences.</p>
-                    </div>
-
-                    <div class="footer-column">
-                        <h4>Quick Links</h4>
-                        <ul class="footer-links">
-                            <li><a href="#home">Home</a></li>
-                            <li><a href="#Features">Features</a></li>
-                            <li><a href="#portfolio">Portfolio</a></li>
-                            <li><a href="#Contact">Contact</a></li>
-                        </ul>
-                    </div>
-
-                    <div class="footer-column">
-                        <h4>Services</h4>
-                        <ul class="footer-links">
-                            <li><a href="#">UI/UX Design</a></li>
-                            <li><a href="#">Web Design</a></li>
-                            <li><a href="#">App Design</a></li>
-                            <li><a href="#">Brand Identity</a></li>
-                        </ul>
-                    </div>
-
-                    <div class="footer-column">
-                        <h4>Contact</h4>
-                        <div class="contact-info">
-                            <i class="fas fa-phone"></i>
-                            <span>+977 9849208602</span>
-                        </div>
-                        <div class="contact-info">
-                            <i class="fas fa-envelope"></i>
-                            <span>anglakpa11@gmail.com</span>
-                        </div>
-                        <div class="contact-info">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <span>Kathmandu, Nepal</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="copyright">
-                    <p>&copy; 2023 Ang Lakpa Sherpa. All Rights Reserved.</p>
-                </div>
-            </footer>
-        </main>
-    </div>
+        <section class="section dark"><div class="split"><div class="section-index">[07]<span>Learnings</span></div><div><h2>Small UX decisions shape the whole experience.</h2><p class="intro">The project reinforced the value of content hierarchy, clear navigation, returning-user patterns, and payment flows that feel native to the audience.</p></div></div></section>
+    </main>
+    <footer><strong>Neplay / Case study</strong><small>Designed by Ang Lakpa Sherpa · Kathmandu, Nepal</small></footer>
 </body>
 </html>
