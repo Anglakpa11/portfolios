@@ -1,0 +1,26 @@
+
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased selection:bg-white selection:text-black;
+    overscroll-behavior-y: none;
+    cursor: none; /* Hide default cursor */
+    overflow-x: hidden;
+  }
+
+  a, button {
+    cursor: none;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
