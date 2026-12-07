@@ -37,10 +37,10 @@ export const PORTFOLIO_DATA = {
       image: "/assets/work2.png"
     },
     {
-      title: "Web Design",
+      title: "UI/UX design",
       description: "Building high-performance, responsive websites that combine aesthetic appeal with technical excellence.",
       features: ["Responsive Design", "Webflow Development", "Interaction Design"],
-      image: "/assets/work3.png"
+      image: "/assets/new2.png"
     }
   ],
   process: [

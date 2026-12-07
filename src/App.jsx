@@ -2,9 +2,9 @@ import { useState, useRef, useEffect } from 'react';
 import { motion as Motion, AnimatePresence, useScroll, useTransform } from 'framer-motion';
 import Navbar from './sections/Navbar';
 import Hero from './sections/Hero';
-import IntroBanner from './sections/IntroBanner';
+import IntroBanner from './sections/About';
 import SelectedWork from './sections/SelectedWork';
-import About from './sections/About';
+import About from './sections/Abouts';
 import Discovery from './sections/Discovery';
 import Motivation from './sections/Motivation';
 import Services from './sections/Services';
@@ -104,9 +104,7 @@ function App() {
               <IntroBanner />
               <ImageZoom />
               <SelectedWork onOpenCaseStudy={handleOpenCaseStudy} />
-              <About />
               <Discovery />
-              <Motivation />
               <Services />
               <Experience />
               <TechStack />
