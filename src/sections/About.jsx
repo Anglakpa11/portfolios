@@ -16,16 +16,8 @@ export default function About() {
   // Full scroll range for the single Bio block
   const bioProgress = useTransform(scrollYProgress, [0, 1], [0, 1]);
 
-  const handleMouseEnter = () => {
-    window.dispatchEvent(new CustomEvent('updateCursor', { detail: { mode: 'resume', text: 'DOWNLOAD RESUME' } }));
-  };
-
-  const handleMouseLeave = () => {
-    window.dispatchEvent(new CustomEvent('updateCursor', { detail: { mode: 'default' } }));
-  };
-
   const handleGlobalDownload = () => {
-    // Allows massive container to be clicked to download as the cursor promises
+    // Allows container to be clicked to download resume
     const link = document.createElement('a');
     link.href = cvPdf;
     link.download = "Ang_Lakpa_Sherpa_CV.pdf";
@@ -39,8 +31,6 @@ export default function About() {
       <div
         ref={containerRef}
         className="h-[250vh] md:h-[400vh] relative w-full cursor-pointer text-justify"
-        onMouseEnter={handleMouseEnter}
-        onMouseLeave={handleMouseLeave}
         onClick={handleGlobalDownload}
       >
         <div className="sticky top-0 h-screen w-full flex flex-col px-[24px] md:px-[40px] overflow-hidden">
@@ -54,7 +44,7 @@ export default function About() {
                   ABOUT ME
                 </h2>
                 <p className="text-[10px] md:text-[16px] font-bold uppercase tracking-wide text-[#FFFFFF] mt-2 md:mt-4 opacity-70">
-                  FROM KATHMANDU - UXUI DESIGNER
+                  FROM KATHMANDU - PRODUCT DESIGNER
                 </p>
               </div>
               <div className="hidden md:flex w-[48px] h-[48px] rounded-full border border-white/30" />
@@ -68,7 +58,7 @@ export default function About() {
                 onClick={(e) => e.stopPropagation()} 
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="bg-[#6C3BFF] px-5 md:px-6 py-2 md:py-3 rounded-[4px] text-white text-[9px] md:text-[12px] font-bold tracking-[0.1em] uppercase cursor-pointer hover:bg-[#5a2ee0] transition-colors inline-block"
+                className="bg-[#6D3BFF] px-5 md:px-6 py-2 md:py-3 rounded-[4px] text-white text-[9px] md:text-[12px] font-bold tracking-[0.1em] uppercase cursor-pointer hover:bg-[#5b2ee6] transition-colors inline-block"
               >
                 DOWNLOAD RESUME
               </motion.a>

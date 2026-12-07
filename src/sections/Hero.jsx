@@ -1,188 +1,85 @@
-import { useState, useEffect } from 'react';
-import { motion, useScroll, useTransform } from 'framer-motion';
-import { Timer } from 'lucide-react';
-import CustomCursor from '../components/CustomCursor';
-import FloatingBalls from '../components/FloatingBalls';
+import { motion as Motion } from 'framer-motion';
+import { ArrowDown } from 'lucide-react';
 
 export default function Hero() {
-  const [isMobile, setIsMobile] = useState(false);
-  const [autoHover, setAutoHover] = useState(false);
-
-  useEffect(() => {
-    const checkMobile = () => {
-      const mobile = window.innerWidth < 768;
-      setIsMobile(mobile);
-      
-      if (!mobile) {
-        setAutoHover(false);
-      }
-    };
-
-    checkMobile();
-    window.addEventListener('resize', checkMobile);
-
-    let interval;
-    if (isMobile) {
-      interval = setInterval(() => {
-        setAutoHover(prev => !prev);
-      }, 3000);
-    }
-
-    return () => {
-      window.removeEventListener('resize', checkMobile);
-      if (interval) clearInterval(interval);
-    };
-  }, [isMobile]);
-  const { scrollYProgress } = useScroll();
-  const scale = useTransform(scrollYProgress, [0, 0.3], [1.1, 0.9]);
-
   return (
-    <section id="hero" className="relative h-screen min-h-[600px] w-full flex flex-col pt-[120px] md:pt-[140px] pb-[36px] px-[24px] md:px-[40px] overflow-hidden bg-background">
-      <CustomCursor />
-      <div className="absolute inset-0 z-0 pointer-events-none">
-        <FloatingBalls />
-      </div>
-      
-      {/* Text Group */}
-      <div className="flex flex-col mt-auto items-start text-left pb-[80px] md:pb-[120px] z-10 w-full relative">
-        {/* Small Label - Now above title */}
-        <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.2, duration: 0.8 }}
-            className="flex items-center gap-3 mb-4"
-        >
-          <Timer size={18} className="text-accent" />
-          <span className="text-[#FFFFFF] text-[10px] md:text-[15px] font-medium tracking-[0.1em] mt-0.5 uppercase">
-            KICKSTART YOUR UI/UX PROJECT
-          </span>
-        </motion.div>
+    <section
+      id="hero"
+      className="relative h-screen min-h-[660px] w-full overflow-hidden flex flex-col justify-end px-[24px] md:px-[48px] pb-[44px] md:pb-[64px] pt-[100px] bg-[#04060d]"
+      style={{
+        backgroundImage:
+          'radial-gradient(ellipse 75% 68% at 55% 36%, rgba(30, 56, 114, 0.78) 0%, rgba(16, 29, 64, 0.58) 46%, #05070e 82%, #000000 100%)',
+      }}
+    >
+      {/* Subtle purple ambient accent glow */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute top-[18%] left-[52%] -translate-x-1/2 w-[520px] h-[520px] rounded-full opacity-20 blur-[120px] bg-[#6D3BFF]"
+      />
 
-        {/* Main Typography Area with Character-Level Name Reveal Hover */}
-        <motion.div
-            initial="initial"
-            whileHover="hover"
-            animate={autoHover ? "hover" : "initial"}
-            className="flex flex-col items-start font-black leading-[0.85] md:leading-[0.8] tracking-[-0.04em] text-[#FFFFFF] cursor-default text-[clamp(36px,12vw,48px)] md:text-[110px] lg:text-[130px] relative z-10 select-none"
-        >
-          {/* First Row: UX/UI -> ANG */}
-          <div className="relative overflow-hidden h-max w-max flex items-center">
-            {/* Slide Out: UX/UI */}
-            <div className="flex">
-              {"UX/UI".split("").map((char, index) => (
-                <motion.span
-                  key={index}
-                  variants={{
-                    initial: { x: 0, opacity: 1 },
-                    hover: { x: "-110%", opacity: 0 }
-                  }}
-                  transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1], delay: index * 0.03 }}
-                  className="inline-block"
-                >
-                  {char}
-                </motion.span>
-              ))}
-            </div>
-
-            {/* Slide In: ANG */}
-            <div className="absolute inset-x-0 flex">
-              {"ANG".split("").map((char, index) => (
-                <motion.span
-                  key={index}
-                  variants={{
-                    initial: { x: "120%", opacity: 0 },
-                    hover: { x: 0, opacity: 1 }
-                  }}
-                  transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1], delay: index * 0.03 + 0.1 }}
-                  className="inline-block text-[#6C3BFF]"
-                >
-                  {char}
-                </motion.span>
-              ))}
-            </div>
-          </div>
-
-          {/* Second Row: DESIGNER -> LAKPA */}
-          <div className="relative overflow-hidden h-max w-max flex items-center">
-            {/* Slide Out: DESIGNER */}
-            <div className="flex pt-2 md:pt-4">
-              {"DESIGNER".split("").map((char, index) => (
-                <motion.span
-                  key={index}
-                  variants={{
-                    initial: { x: 0, opacity: 1 },
-                    hover: { x: "-110%", opacity: 0 }
-                  }}
-                  transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1], delay: (index + 4) * 0.03 }}
-                  className="inline-block"
-                >
-                  {char}
-                </motion.span>
-              ))}
-            </div>
-
-            {/* Slide In: LAKPA */}
-            <div className="absolute inset-x-0 flex pt-2 md:pt-4">
-              {"LAKPA".split("").map((char, index) => (
-                <motion.span
-                  key={index}
-                  variants={{
-                    initial: { x: "120%", opacity: 0 },
-                    hover: { x: 0, opacity: 1 }
-                  }}
-                  transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1], delay: (index + 3) * 0.03 + 0.15 }}
-                  className="inline-block text-[#6C3BFF]"
-                >
-                  {char}
-                </motion.span>
-              ))}
-            </div>
-          </div>
-        </motion.div>
-
-      </div>
-
-
-      {/* Bottom Right Badges / CTA */}
-      <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 0.8 }}
-          className="absolute bottom-[24px] md:bottom-[36px] left-[24px] md:left-auto right-[24px] md:right-[40px] flex items-center justify-between md:justify-end gap-6 md:gap-8 z-20"
+      {/* Centered / Slightly Right-Shifted Portrait */}
+      <Motion.div
+        initial={{ opacity: 0, scale: 1.04 }}
+        animate={{ opacity: 1, scale: 1 }}
+        transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
+        className="pointer-events-none absolute inset-x-0 bottom-0 top-[56px] md:top-[64px] flex justify-center md:justify-center md:pl-[10%] z-0 select-none"
       >
-        <motion.a
-          href="#work"
-          initial="initial"
-          whileHover="hover"
-          className="relative overflow-hidden block text-[#FFFFFF] hover:text-[#FFFFFF] transition-colors text-[14px] md:text-[17px] font-medium"
-        >
-          <motion.div
-            variants={{
-              initial: { y: 0 },
-              hover: { y: "-100%" }
-            }}
-            transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-          >
-            ( SEE ALL PROJECTS )
-          </motion.div>
-          <motion.div
-            variants={{
-              initial: { y: "100%" },
-              hover: { y: 0 }
-            }}
-            transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-            className="absolute inset-0"
-          >
-            ( SEE ALL PROJECTS )
-          </motion.div>
-        </motion.a>
+        <img
+          src="/assets/anglakpa.png"
+          alt="Ang Lakpa Sherpa"
+          className="h-full w-auto max-w-none object-cover object-top"
+          style={{
+            maskImage:
+              'radial-gradient(ellipse 56% 74% at 50% 42%, rgba(0,0,0,1) 44%, rgba(0,0,0,0.65) 66%, rgba(0,0,0,0) 88%)',
+            WebkitMaskImage:
+              'radial-gradient(ellipse 56% 74% at 50% 42%, rgba(0,0,0,1) 44%, rgba(0,0,0,0.65) 66%, rgba(0,0,0,0) 88%)',
+          }}
+        />
+      </Motion.div>
 
-        <div className="hidden md:flex h-[34px] md:h-[42px] px-[14px] md:px-[20px] rounded-full bg-white text-black text-[10px] md:text-[14px] items-center gap-2 font-bold tracking-tight">
-          <svg width="10" height="10" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" className="md:w-[12px] md:h-[12px]">
-            <path d="M6 0L12 6L6 12L0 6L6 0Z" fill="black" />
-          </svg>
+      {/* Bottom & Left Contrast Scrim */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-t from-black/85 via-black/25 to-transparent"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-y-0 left-0 w-full md:w-[55%] z-10 bg-gradient-to-r from-black/60 via-black/20 to-transparent"
+      />
+
+      {/* Bottom-Left Editorial Content */}
+      <Motion.div
+        initial={{ opacity: 0, y: 28 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1], delay: 0.15 }}
+        className="relative z-20 w-full max-w-[1280px] flex flex-col items-start"
+      >
+        <h1 className="font-bold tracking-[-0.035em] leading-[1.02] text-[clamp(36px,7vw,76px)]">
+          <span className="block text-white">Ang Lakpa Sherpa.</span>
+          <span className="block text-white/60">Product &amp; UX/UI designer.</span>
+        </h1>
+
+        <p className="mt-4 md:mt-5 text-[14px] md:text-[16px] leading-[1.55] text-white/75 max-w-[440px]">
+          Crafting clean, user-centered web and mobile
+          experiences through research, wireframing, and design systems.
+        </p>
+
+        <div className="mt-6 md:mt-8 flex flex-wrap items-center gap-3.5">
+          <a
+            href="#work"
+            className="inline-flex items-center justify-center gap-2 h-[44px] md:h-[48px] px-6 rounded-full bg-white text-[#0A0A0A] font-semibold text-[14px] hover:bg-white/90 transition-colors cursor-pointer"
+          >
+            <span>View my work</span>
+            <ArrowDown size={15} />
+          </a>
+          <a
+            href="#about"
+            className="inline-flex items-center justify-center h-[44px] md:h-[48px] px-6 rounded-full bg-white/[0.06] backdrop-blur-sm text-white border border-white/25 font-medium text-[14px] hover:bg-white/15 hover:border-white/40 transition-colors cursor-pointer"
+          >
+            About me
+          </a>
         </div>
-      </motion.div>
+      </Motion.div>
     </section>
   );
 }

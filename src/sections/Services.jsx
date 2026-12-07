@@ -8,7 +8,7 @@ const ServiceIcon = ({ title }) => {
   const iconProps = { size: 28, strokeWidth: 1.5, className: "text-white/90" };
   const lowerTitle = title.toLowerCase();
 
-  if (lowerTitle.includes('ux/ui')) return <X {...iconProps} />;
+  if (lowerTitle.includes('ux/ui') || lowerTitle.includes('product')) return <X {...iconProps} />;
   if (lowerTitle.includes('graphic')) return <Disc {...iconProps} />;
   if (lowerTitle.includes('web')) return <Columns {...iconProps} />;
 
@@ -54,7 +54,7 @@ export default function Services() {
             {/* Action Button Part */}
             <div className="flex items-center gap-4 md:gap-6 group cursor-pointer">
               <div className="w-[10px] h-[10px] md:w-[12px] md:h-[12px] bg-white rounded-full shrink-0" />
-              <div className="bg-[#6C3BFF] h-[40px] md:h-[48px] px-6 md:px-8 flex items-center justify-center rounded-[4px] text-[10px] md:text-[14px] font-bold tracking-[0.1em] uppercase group-hover:bg-[#5a2ee0] transition-colors">
+              <div className="bg-[#6D3BFF] h-[40px] md:h-[48px] px-6 md:px-8 flex items-center justify-center rounded-[4px] text-[10px] md:text-[14px] font-bold tracking-[0.1em] uppercase group-hover:bg-[#5b2ee6] transition-colors">
                 DISCOVER
               </div>
             </div>

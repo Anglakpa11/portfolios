@@ -111,7 +111,7 @@ export default function FloatingBalls() {
     };
     handleResize();
 
-    const colors = ['#6C3BFF', '#4880FF', '#FFFFFF', '#6C3BFF88'];
+    const colors = ['#6D3BFF', '#4880FF', '#FFFFFF', '#6D3BFF88'];
     particlesRef.current = Array.from({ length: 18 }, () => new Particle(canvas, colors));
 
     const animate = () => {
@@ -128,7 +128,6 @@ export default function FloatingBalls() {
 
     const onMouseMove = (e) => {
       mouseRef.current = { x: e.clientX, y: e.clientY };
-      window.dispatchEvent(new CustomEvent('cursorNearBall', { detail: true }));
     };
 
     const onMouseDown = (e) => {

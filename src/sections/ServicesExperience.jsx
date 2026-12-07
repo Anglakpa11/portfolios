@@ -8,7 +8,7 @@ const ServiceIcon = ({ title }) => {
   const iconProps = { size: 28, strokeWidth: 1.5, className: "text-white/90" };
   const lowerTitle = title.toLowerCase();
   
-  if (lowerTitle.includes('ux/ui')) return <X {...iconProps} />;
+  if (lowerTitle.includes('ux/ui') || lowerTitle.includes('product')) return <X {...iconProps} />;
   if (lowerTitle.includes('graphic')) return <Disc {...iconProps} />;
   if (lowerTitle.includes('web')) return <Columns {...iconProps} />;
   
@@ -28,7 +28,7 @@ const ExperienceIcon = () => (
         e.target.nextSibling.style.display = 'flex';
       }}
     />
-    <div className="hidden text-[#6C3BFF] text-[40px] md:text-[50px] font-bold leading-none select-none items-center justify-center">
+    <div className="hidden text-[#6D3BFF] text-[40px] md:text-[50px] font-bold leading-none select-none items-center justify-center">
       <span className="scale-x-[-1] inline-block -mr-1">{"{"}</span>
       <span className="inline-block">{"{"}</span>
     </div>
@@ -65,7 +65,7 @@ export default function ServicesExperience() {
             {/* Action Button Part */}
             <div className="flex items-center gap-6 group cursor-pointer">
               <div className="w-[12px] h-[12px] bg-white rounded-full" />
-              <div className="bg-[#6C3BFF] h-[48px] px-8 flex items-center justify-center rounded-[4px] text-[12px] md:text-[14px] font-bold tracking-[0.1em] uppercase group-hover:bg-[#5a2ee0] transition-colors">
+              <div className="bg-[#6D3BFF] h-[48px] px-8 flex items-center justify-center rounded-[4px] text-[12px] md:text-[14px] font-bold tracking-[0.1em] uppercase group-hover:bg-[#5b2ee6] transition-colors">
                 DISCOVER
               </div>
             </div>
@@ -172,7 +172,7 @@ export default function ServicesExperience() {
               </h2>
               <div className="max-w-[700px]">
                 <p className="text-[14px] md:text-[18px] font-bold uppercase tracking-[0.05em] leading-[1.4] text-white/80">
-                  SHOWCASING MY VISUAL <span className="underline decoration-[#6C3BFF] underline-offset-8 decoration-2 text-white">DESIGNING JOURNEY</span>
+                  SHOWCASING MY VISUAL <span className="underline decoration-[#6D3BFF] underline-offset-8 decoration-2 text-white">DESIGNING JOURNEY</span>
                 </p>
               </div>
             </div>
@@ -180,7 +180,7 @@ export default function ServicesExperience() {
             {/* Year Range Pill */}
             <div className="flex items-center gap-4 group">
               <div className="w-[12px] h-[12px] bg-white rounded-full" />
-              <div className="bg-[#6C3BFF] h-[36px] px-6 flex items-center justify-center rounded-full text-[12px] md:text-[14px] font-bold tracking-[0.1em] uppercase text-white shadow-[0_0_20px_rgba(108,59,255,0.3)]">
+              <div className="bg-[#6D3BFF] h-[36px] px-6 flex items-center justify-center rounded-full text-[12px] md:text-[14px] font-bold tracking-[0.1em] uppercase text-white shadow-[0_0_20px_rgba(109,59,255,0.3)]">
                 {experienceHeader.currentYearRange}
               </div>
             </div>
@@ -212,7 +212,7 @@ export default function ServicesExperience() {
                 <div className="flex-1 space-y-4">
                   <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
                     <div className="space-y-1">
-                      <h4 className="text-[28px] md:text-[40px] font-bold uppercase leading-none tracking-tight text-white group-hover:text-[#6C3BFF] transition-colors duration-300">
+                      <h4 className="text-[28px] md:text-[40px] font-bold uppercase leading-none tracking-tight text-white group-hover:text-[#6D3BFF] transition-colors duration-300">
                         {exp.company}
                       </h4>
                       <p className="text-[16px] md:text-[20px] font-bold uppercase tracking-wider text-white/50">

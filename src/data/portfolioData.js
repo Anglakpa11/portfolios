@@ -1,23 +1,22 @@
 export const PORTFOLIO_DATA = {
   hero: {
-    title: "Product Designer",
+    title: "UX/UI DESIGNER",
     subtitle: [
-      "We approach design by first observing the product, the context, and how things actually work.",
-      "Design decisions come later. Understanding comes first."
+      "We approach design by understanding user needs, identifying challenges, and turning insights into meaningful digital experiences."
     ],
     company: ""
   },
   work: [
     { id: "01", title: "NEPLAY DESIGN", category: "UX/UI DESIGN", link: "#", image: "/assets/neplay.png", overview: "Neplay is a streaming and entertainment platform. We overhauled the mobile experience with seamless navigation, immersive discovery modes, and a robust feature set.", tags: "Product Design, App Development", industry: "Entertainment & Media", client: "Neplay Studios", year: "2025" },
-    { id: "02", title: "EDTRAA INSTITUTIONAL", category: "UX/UI DESIGN", link: "https://www.behance.net/gallery/246879257/Edtraa-institution-Dashboard", image: "/assets/edtraa.png", overview: "A comprehensive institutional management dashboard for edtraa, focused on data clarity, role-based workflows, and human-centered logic.", tags: "SaaS Dashboard, UI/UX", industry: "EdTech", client: "edtraa", year: "2024" },
-    { id: "03", title: "ZAMEEN REDESIGN", category: "UX/UI DESIGN", link: "https://www.behance.net/gallery/231456319/real-estate-website", image: "/assets/zameen.png", overview: "A complete redesign of the real estate platform Zameen, concentrating on high-performance property searches and modern aesthetic presentation.", tags: "Web Design, UX Strategy", industry: "Real Estate", client: "Zameen Corp", year: "2024" },
-    { id: "04", title: "CAR WEBSITE", category: "UX/UI DESIGN", link: "https://www.behance.net/gallery/235143029/Parallel-Effect", image: "/assets/car.png", overview: "An elegant dealership and automotive platform designed to showcase high-end vehicles with immersive visuals and intuitive filtering options.", tags: "Creative Direction, WebFlow", industry: "Automotive", client: "Luxury Motors", year: "2024" },
+    { id: "02", title: "EDTRAA INSTITUTIONAL", category: "UX/UI DESIGN", link: "https://www.behance.net/gallery/246879257/Edtraa-institution-Dashboard", image: "/assets/edtraa.png", overview: "A comprehensive institutional management dashboard for edtraa, focused on data clarity, role-based workflows, and human-centered logic.", tags: "SaaS Dashboard, UI/UX", industry: "EdTech", client: "edtraa", year: "2026" },
+    { id: "03", title: "NEPOVIT tiles redesign", category: "UX/UI DESIGN", link: "https://www.behance.net/gallery/231456319/real-estate-website", image: "/assets/zameen.png", overview: "A complete redesign of the real estate platform Zameen, concentrating on high-performance property searches and modern aesthetic presentation.", tags: "Web Design, UX Strategy", industry: "Real Estate", client: "Zameen Corp", year: "2026" },
+    { id: "04", title: "Business management", category: "UX/UI DESIGN", link: "https://www.behance.net/gallery/235143029/Parallel-Effect", image: "/assets/car.png", overview: "An elegant dealership and automotive platform designed to showcase high-end vehicles with immersive visuals and intuitive filtering options.", tags: "Creative Direction, WebFlow", industry: "Automotive", client: "Luxury Motors", year: "2026" },
     { id: "05", title: "NEWS APP", category: "UX/UI DESIGN", link: "https://www.behance.net/gallery/230456311/News-apps-design", image: "/assets/newsapp.jpg", overview: "A fast, accessible news reading experience prioritizing typography, readability, and personalized content feeds for modern users.", tags: "App Design, Interaction", industry: "Publishing", client: "Daily Digest", year: "2023" },
     { id: "06", title: "ECOMMERCE", category: "UX/UI DESIGN", link: "https://www.behance.net/gallery/230453605/Ecommerce-ui-Design-for-mobile-and-Desktop", image: "/assets/ecommerce.jpg", overview: "A streamlined, minimal e-commerce storefront designed to maximize conversions through frictionless checkout flows and beautiful product galleries.", tags: "E-commerce, UI Design", industry: "Retail", client: "Boutique Brand", year: "2023" }
   ],
   about: {
-    heading: "From Kathmandu - UxUi Designer. let's works together",
-    bio: "I am Ang lakpa sherpa, A passionate UI/UX designer and art enthusiast. I create clean, user-centered digital experiences that blend functionality with aesthetics. With a growing portfolio of design projects and a solid understanding of user research, wireframing, and visual design, I strive to design interfaces that are both intuitive and visually engaging. My journey reflects continuous learning, creative exploration, and a commitment to solving real-world problems through design.",
+    heading: "From Kathmandu - Product Designer. let's works together",
+    bio: "I am Ang lakpa sherpa, A passionate Product Designer and art enthusiast. I create clean, user-centered digital experiences that blend functionality with aesthetics. With a growing portfolio of design projects and a solid understanding of user research, wireframing, and visual design, I strive to design interfaces that are both intuitive and visually engaging. My journey reflects continuous learning, creative exploration, and a commitment to solving real-world problems through design.",
     mission: "Transforming ideas into beautiful Experiences"
   },
   servicesHeader: {
@@ -26,8 +25,8 @@ export const PORTFOLIO_DATA = {
   },
   services: [
     {
-      title: "Ui/ux designing",
-      description: "I provide user-centered UI/UX design services focused on creating intuitive, visually engaging, and functional digital experiences.",
+      title: "Product designing",
+      description: "I provide user-centered product design services focused on creating intuitive, visually engaging, and functional digital experiences.",
       features: ["User Research & Analysis", "UI Design", "Wireframing"],
       image: "/assets/work1.png"
     },
@@ -109,15 +108,15 @@ export const PORTFOLIO_DATA = {
   experience: [
     {
       period: "10 DEC 2025 - PRESENT",
-      role: "UX/UI DESIGNER",
+      role: "PRODUCT DESIGNER",
       company: "KREZONA AGENCY",
-      description: "Worked as a Junior UI/UX Designer creating user-friendly and visually appealing designs for web and mobile platforms. Assisted in user research, wireframing, prototyping, and usability testing while collaborating closely with developers and product teams to deliver intuitive, responsive, and consistent digital experiences."
+      description: "Worked as a Junior Product Designer creating user-friendly and visually appealing designs for web and mobile platforms. Assisted in user research, wireframing, prototyping, and usability testing while collaborating closely with developers and product teams to deliver intuitive, responsive, and consistent digital experiences."
     },
     {
       period: "AUG 2025 - NOV 2025",
-      role: "UX/UI DESIGNER INTERN",
+      role: "PRODUCT DESIGNER INTERN",
       company: "KREZONA AGENCY",
-      description: "Worked as a UI/UX Design Intern assisting in creating wireframes, prototypes, and user interface designs for web and mobile applications. Supported user research, usability testing, and collaborated with team members to improve user experience and visual consistency across products."
+      description: "Worked as a Product Design Intern assisting in creating wireframes, prototypes, and user interface designs for web and mobile applications. Supported user research, usability testing, and collaborated with team members to improve user experience and visual consistency across products."
     }
   ],
   stack: [

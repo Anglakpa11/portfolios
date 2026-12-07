@@ -43,7 +43,7 @@ export default function Preloader({ onComplete }) {
           <h1 className="text-[100px] md:text-[140px] font-black tracking-tighter text-[#FFFFFF] leading-none">
             {percent}
           </h1>
-          <span className="text-[24px] md:text-[32px] font-bold text-[#6C3BFF]">
+          <span className="text-[24px] md:text-[32px] font-bold text-[#6D3BFF]">
             %
           </span>
         </div>
@@ -51,7 +51,7 @@ export default function Preloader({ onComplete }) {
         {/* Horizontal Progress Bar */}
         <div className="w-full h-[2px] bg-white/10 relative overflow-hidden rounded-full">
           <motion.div
-            className="absolute inset-y-0 left-0 bg-[#6C3BFF] shadow-[0_0_20px_rgba(108,59,255,0.5)]"
+            className="absolute inset-y-0 left-0 bg-[#6D3BFF] shadow-[0_0_20px_rgba(109,59,255,0.5)]"
             style={{ width: `${percent}%` }}
             transition={{ type: "spring", stiffness: 100, damping: 20 }}
           />

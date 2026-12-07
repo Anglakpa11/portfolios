@@ -24,7 +24,7 @@ export default function Contact() {
             transition={{ duration: 0.8, ease: "easeOut" }}
             className="text-[clamp(44px,11vw,60px)] md:text-[8vw] lg:text-[100px] font-black uppercase leading-[0.9] tracking-[-0.05em] mb-8"
           >
-            LET'S MAKE YOUR <br /> <span className="text-[#6C3BFF]">DESIGN SHINE</span>
+            LET'S MAKE YOUR <br /> <span className="text-[#6D3BFF]">DESIGN SHINE</span>
           </motion.h2>
 
           <motion.p
@@ -49,11 +49,11 @@ export default function Contact() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: 0.6 + (idx * 0.1) }}
-                className="group relative flex items-center gap-2 text-[12px] md:text-[18px] font-bold uppercase tracking-widest text-white/90 hover:text-[#6C3BFF] transition-colors duration-300"
+                className="group relative flex items-center gap-2 text-[12px] md:text-[18px] font-bold uppercase tracking-widest text-white/90 hover:text-[#6D3BFF] transition-colors duration-300"
               >
                 <span className="relative">
                   {social.name}
-                  <span className="absolute -bottom-1 left-0 w-0 h-[1px] bg-[#6C3BFF] group-hover:w-full transition-all duration-300" />
+                  <span className="absolute -bottom-1 left-0 w-0 h-[1px] bg-[#6D3BFF] group-hover:w-full transition-all duration-300" />
                 </span>
                 <span className="text-[10px] md:text-[12px] transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform duration-300">↗</span>
               </motion.a>

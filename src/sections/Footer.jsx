@@ -47,7 +47,7 @@ const MagneticLetter = ({ char, index }) => {
         transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1], delay: index * 0.02 + 0.05 }}
         className="absolute inset-0 block"
       >
-        <span className="text-[#6C3BFF] block">{char}</span>
+        <span className="text-[#6D3BFF] block">{char}</span>
       </motion.div>
     </motion.div>
   );
@@ -156,7 +156,7 @@ const HidingBall = ({ footerRef }) => {
         left: pos.x, 
         top: pos.y,
         scale: isCaught ? 1.2 : (canBeCaught ? 1.1 : 1),
-        backgroundColor: isCaught ? "#D3FF52" : (canBeCaught ? "#6C3BFF" : "#6C3BFF"),
+        backgroundColor: isCaught ? "#D3FF52" : (canBeCaught ? "#6D3BFF" : "#6D3BFF"),
         boxShadow: isCaught 
           ? "0 0 60px rgba(211,255,82,0.6)" 
           : (canBeCaught ? "0 0 50px rgba(108,59,255,0.8)" : "0 0 40px rgba(108,59,255,0.4)")
@@ -245,7 +245,7 @@ export default function Footer() {
             {/* Back to Top */}
             <button
               onClick={scrollToTop}
-              className="hover:text-[#6C3BFF] transition-colors duration-300 flex items-center gap-2 group cursor-pointer"
+              className="hover:text-[#6D3BFF] transition-colors duration-300 flex items-center gap-2 group cursor-pointer"
             >
               BACK TO TOP ↗
             </button>

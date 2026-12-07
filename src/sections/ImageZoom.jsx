@@ -31,31 +31,9 @@ export default function ImageZoom() {
 
       {/* Subtitle below image on the left side */}
       <div className="w-full px-[24px] md:px-[40px] mt-[32px] md:mt-[40px] flex justify-start">
-        <motion.div
-          initial="initial"
-          whileHover="hover"
-          className="relative overflow-hidden block text-[#FFFFFF] text-[clamp(18px,4.5vw,24px)] md:text-[24px] max-w-[600px] leading-relaxed font-medium cursor-pointer"
-        >
-          <motion.div
-            variants={{
-              initial: { y: 0 },
-              hover: { y: "-100%" }
-            }}
-            transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-          >
-            {PORTFOLIO_DATA.hero.subtitle}
-          </motion.div>
-          <motion.div
-            variants={{
-              initial: { y: "100%" },
-              hover: { y: 0 }
-            }}
-            transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-            className="absolute inset-0"
-          >
-            {PORTFOLIO_DATA.hero.subtitle}
-          </motion.div>
-        </motion.div>
+        <div className="text-[#FFFFFF] text-[clamp(18px,4.5vw,24px)] md:text-[24px] max-w-[600px] leading-relaxed font-medium">
+          {PORTFOLIO_DATA.hero.subtitle}
+        </div>
       </div>
     </section>
   );

@@ -49,14 +49,14 @@ export default function TechStack() {
               transition={{ duration: 0.6, ease: "easeOut", delay: 0.4 }}
               className="text-[12px] md:text-[18px] font-bold uppercase tracking-[0.05em] leading-[1.4] text-white/70 order-2 mt-2"
             >
-              EXPLORE MY CURATED <span className="underline decoration-[#6C3BFF] underline-offset-8 decoration-2 text-white">TOP DESIGN PICS</span>
+              EXPLORE MY CURATED <span className="underline decoration-[#6D3BFF] underline-offset-8 decoration-2 text-white">TOP DESIGN PICS</span>
             </motion.p>
           </div>
 
           {/* Status Pill - Same as Year Range Pill */}
           <div className="flex items-center gap-4 group pb-8 md:pb-12 lg:pb-0">
             <div className="w-[10px] h-[10px] md:w-[12px] md:h-[12px] bg-white rounded-full shrink-0" />
-            <div className="bg-[#6C3BFF] h-[32px] md:h-[36px] px-5 md:px-6 flex items-center justify-center rounded-full text-[10px] md:text-[14px] font-bold tracking-[0.1em] uppercase text-white shadow-[0_0_20px_rgba(108,59,255,0.3)]">
+            <div className="bg-[#6D3BFF] h-[32px] md:h-[36px] px-5 md:px-6 flex items-center justify-center rounded-full text-[10px] md:text-[14px] font-bold tracking-[0.1em] uppercase text-white shadow-[0_0_20px_rgba(109,59,255,0.3)]">
               MY SKILL
             </div>
           </div>
@@ -123,7 +123,7 @@ export default function TechStack() {
                               hover: { x: 0, opacity: 1 }
                             }}
                             transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1], delay: charIndex * 0.02 + 0.1 }}
-                            className="text-[24px] md:text-[40px] font-bold uppercase leading-none tracking-tight text-[#6C3BFF] inline-block"
+                            className="text-[24px] md:text-[40px] font-bold uppercase leading-none tracking-tight text-[#6D3BFF] inline-block"
                           >
                             {char === " " ? "\u00A0" : char}
                           </motion.span>

@@ -58,7 +58,7 @@ export default function Motivation() {
                 transition={{ duration: 0.6, ease: "easeOut", delay: 0.4 }}
                 className="text-[12px] md:text-[18px] font-bold uppercase tracking-[0.05em] leading-[1.4] text-white/70 order-2 mt-2"
               >
-                THE JOURNEY OF CREATIVE <span className="underline decoration-[#6C3BFF] underline-offset-8 decoration-2 text-white">INSPIRATION</span>
+                THE JOURNEY OF CREATIVE <span className="underline decoration-[#6D3BFF] underline-offset-8 decoration-2 text-white">INSPIRATION</span>
               </motion.p>
             </div>
 
@@ -91,7 +91,7 @@ export default function Motivation() {
                 "DESIGN IS NOT JUST WHAT IT LOOKS LIKE AND FEELS LIKE. DESIGN IS HOW IT WORKS."
               </h3>
               <div className="flex justify-start pt-1 md:pt-2">
-                <p className="text-[14px] md:text-[18px] lg:text-[20px] font-bold uppercase tracking-widest text-[#6C3BFF]">
+                <p className="text-[14px] md:text-[18px] lg:text-[20px] font-bold uppercase tracking-widest text-[#6D3BFF]">
                   — STEVE JOBS.
                 </p>
               </div>

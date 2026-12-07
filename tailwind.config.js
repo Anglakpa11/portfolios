@@ -13,7 +13,7 @@ export default {
         background: '#000000',
         foreground: '#FFFFFF',
         muted: '#FFFFFF',
-        accent: '#6C3BFF',
+        accent: '#6D3BFF',
         card: '#121212',
         border: '#262626',
       }
