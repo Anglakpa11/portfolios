@@ -1,107 +1,4 @@
-<<<<<<< HEAD
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Neplay OTT case study by Ang Lakpa Sherpa.">
-    <title>Neplay OTT | Case Study</title>
-    <link rel="icon" type="image/svg+xml" href="Asset 1.svg">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-    <style>
-        :root { --ink: #111111; --paper: #f5f4f0; --muted: #74736e; --lime: #d6ff54; --line: #d9d8d2; }
-        * { box-sizing: border-box; margin: 0; }
-        html { scroll-behavior: smooth; }
-        body { background: var(--paper); color: var(--ink); font-family: 'DM Sans', sans-serif; }
-        a { color: inherit; text-decoration: none; }
-        .nav { align-items: center; display: flex; justify-content: space-between; left: 0; padding: 22px 6.8%; position: absolute; top: 0; width: 100%; z-index: 2; }
-        .wordmark { align-items: center; display: flex; font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 700; gap: 10px; }
-        .mark { background: var(--lime); display: inline-block; height: 25px; transform: rotate(45deg); width: 25px; }
-        .nav-links { display: flex; gap: 32px; font-size: 13px; }
-        .nav-links a:hover { color: #779800; }
-        .nav-cta { border: 1px solid var(--ink); padding: 12px 18px; }
-        .hero { background: var(--ink); color: white; min-height: 92vh; padding: 180px 12% 100px 6.8%; position: relative; }
-        .eyebrow, .label { color: var(--lime); font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
-        .hero h1 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(54px, 8.6vw, 132px); letter-spacing: -.06em; line-height: .91; margin: 34px 0; max-width: 980px; }
-        .hero-copy { color: #b3b3ae; font-size: 16px; line-height: 1.55; max-width: 480px; }
-        .hero-meta { display: flex; gap: 44px; margin-top: 72px; }
-        .hero-meta span { color: #777773; display: block; font-size: 11px; margin-bottom: 8px; text-transform: uppercase; }
-        .hero-meta strong { font-size: 15px; font-weight: 500; }
-        .side-dots { display: flex; flex-direction: column; gap: 12px; position: absolute; right: 3.5%; top: 42%; }
-        .side-dots i { background: #696966; display: block; height: 3px; width: 14px; }
-        .side-dots i:first-child { background: var(--lime); }
-        .section { padding: 110px 6.8%; }
-        .section.dark { background: var(--ink); color: white; }
-        .split { display: grid; gap: 8%; grid-template-columns: 27% 1fr; }
-        .section-index { font-size: 13px; font-weight: 700; }
-        .section-index span { display: block; font-weight: 400; margin-top: 20px; max-width: 140px; }
-        .section h2 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(36px, 4.4vw, 68px); letter-spacing: -.055em; line-height: .98; max-width: 720px; }
-        .intro { color: var(--muted); font-size: 17px; line-height: 1.5; margin-top: 30px; max-width: 710px; }
-        .dark .intro { color: #a4a49f; }
-        .list-grid { border-top: 1px solid currentColor; display: grid; gap: 0 34px; grid-template-columns: repeat(2, 1fr); margin-top: 50px; }
-        .list-item { border-bottom: 1px solid rgba(127,127,120,.3); padding: 25px 0; }
-        .list-item h3 { font-size: 18px; margin-bottom: 8px; }
-        .list-item p { color: var(--muted); font-size: 14px; line-height: 1.5; }
-        .dark .list-item p { color: #a4a49f; }
-        .feature-list { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 55px; }
-        .feature-list div { border-left: 1px solid #4b4b47; padding: 20px 26px; }
-        .feature-list div:first-child { border-left: 0; padding-left: 0; }
-        .feature-list h3 { font-size: 17px; margin-bottom: 10px; }
-        .feature-list p { color: #a4a49f; font-size: 14px; line-height: 1.5; }
-        .media { margin: 70px auto 0; max-width: 1140px; }
-        .media img { display: block; height: 520px; object-fit: cover; width: 100%; }
-        .media.duo { display: grid; gap: 20px; grid-template-columns: 1fr 1fr; }
-        .media.duo img { height: 420px; }
-        .caption { color: var(--muted); font-size: 12px; margin-top: 14px; }
-        .outcome { background: var(--lime); padding: 110px 6.8%; }
-        .outcome h2 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(42px, 6vw, 90px); letter-spacing: -.06em; line-height: .92; max-width: 800px; }
-        .outcome p { font-size: 18px; line-height: 1.5; margin-top: 28px; max-width: 560px; }
-        footer { background: var(--ink); color: white; display: flex; justify-content: space-between; padding: 36px 6.8%; }
-        footer small { color: #888883; }
-        @media (max-width: 700px) {
-            .nav { padding: 18px 6%; }.nav-links { display: none; }.nav-cta { padding: 9px 12px; }
-            .hero { min-height: 760px; padding: 150px 6% 70px; }.hero h1 { font-size: 62px; }.hero-meta { gap: 22px; margin-top: 55px; }
-            .section, .outcome { padding: 72px 6%; }.split { display: block; }.section-index { margin-bottom: 48px; }.section-index span { margin-top: 10px; }
-            .list-grid, .feature-list, .media.duo { grid-template-columns: 1fr; }.feature-list div, .feature-list div:first-child { border-left: 0; border-top: 1px solid #4b4b47; padding: 20px 0; }
-            .media { margin-top: 45px; }.media img, .media.duo img { height: 300px; }.intro { font-size: 15px; } footer { display: block; } footer small { display: block; margin-top: 14px; }
-        }
-    </style>
-</head>
-<body>
-    <nav class="nav">
-        <a class="wordmark" href="#top"><i class="mark"></i> Neplay</a>
-        <div class="nav-links"><a href="#problems">Problems</a><a href="#features">Features</a><a href="#process">Process</a></div>
-        <a class="nav-cta" href="mailto:anglakpa11@gmail.com">Let's collaborate ↗</a>
-    </nav>
 
-    <header class="hero" id="top">
-        <div class="eyebrow">OTT platform · UX/UI case study</div>
-        <h1>Making streaming<br>feel effortless.</h1>
-        <p class="hero-copy">A focused OTT experience designed to help people discover content, resume watching, and subscribe with less friction.</p>
-        <div class="hero-meta"><div><span>Role</span><strong>UI/UX Designer</strong></div><div><span>Platform</span><strong>Mobile & web</strong></div><div><span>Focus</span><strong>Discovery · Playback</strong></div></div>
-        <div class="side-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-    </header>
-
-    <main>
-        <section class="section" id="problems"><div class="split"><div class="section-index">[01]<span>Problems</span></div><div><h2>Finding something to watch should never feel like work.</h2><p class="intro">Neplay needed a clearer way to organize a growing content library and guide users from discovery to playback and payment.</p><div class="list-grid"><article class="list-item"><h3>Content discovery</h3><p>Make relevant movies and shows easier to find through clear sections.</p></article><article class="list-item"><h3>Continue watching</h3><p>Bring unfinished movies and episodes back within one tap.</p></article><article class="list-item"><h3>Subscription & payment</h3><p>Create a simple journey with familiar eSewa and Khalti payments.</p></article><article class="list-item"><h3>Navigation</h3><p>Reduce confusion between home, search, library, and profile.</p></article></div></div></div></section>
-
-        <section class="section dark"><div class="split"><div class="section-index">[02]<span>Goals</span></div><div><h2>A simpler path from browse to play.</h2><p class="intro">The design focused on making the platform feel organized, familiar, and quick to use for both new and returning viewers.</p><div class="feature-list"><div><h3>01 / Discover</h3><p>Organize the home screen around trending, recommended, genres, and popular content.</p></div><div><h3>02 / Resume</h3><p>Keep Continue Watching and My List visible so returning users can pick up quickly.</p></div><div><h3>03 / Subscribe</h3><p>Explain plans clearly and connect payment to local methods without extra steps.</p></div></div></div></div></section>
-
-        <section class="section" id="features"><div class="split"><div class="section-index">[03]<span>UX features</span></div><div><h2>Every screen has one clear next step.</h2><p class="intro">The experience brings the essential OTT behaviors together in a consistent system.</p><div class="list-grid"><article class="list-item"><h3>Continue Watching + My List</h3><p>Progress indicators and saved content help users return to what matters.</p></article><article class="list-item"><h3>Search + trending content</h3><p>Fast search works alongside curated content for browsing without overload.</p></article><article class="list-item"><h3>Player preferences</h3><p>Subtitle, audio, fullscreen, and episode controls stay close at hand.</p></article><article class="list-item"><h3>Parental controls</h3><p>Profiles and restrictions make shared viewing more manageable.</p></article></div></div></div></section>
-
-        <section class="section dark" id="process"><div class="split"><div class="section-index">[04]<span>Wireframes</span></div><div><h2>Structure before styling.</h2><p class="intro">Wireframes established the information hierarchy across Home, Search, Content Details, Video Player, My List, Subscription, Payment, and Settings.</p><div class="media"><img src="News app copy.jpg" alt="Mobile interface reference for the Neplay wireframe direction"><p class="caption">Early mobile interface exploration: content hierarchy, scanning, and card-based discovery.</p></div></div></div></section>
-
-        <section class="section"><div class="split"><div class="section-index">[05]<span>Final UI</span></div><div><h2>A visual system built for watching.</h2><p class="intro">The final UI turns the wireframes into a focused viewing experience with clear content cards, strong hierarchy, and low-friction controls.</p><div class="media duo"><img src="ui ecommerce.png" alt="Neplay content card interface direction"><img src="zav.png" alt="Neplay responsive interface direction"></div><p class="caption">Final direction: content-led cards, simple actions, and a consistent responsive language.</p></div></div></section>
-
-        <section class="outcome"><div class="label">[06] Outcome</div><h2>Less searching.<br>More watching.</h2><p>Neplay becomes easier to explore, easier to return to, and easier to subscribe to. The outcome is a streamlined OTT journey across discovery, playback, library, and payment.</p></section>
-
-        <section class="section dark"><div class="split"><div class="section-index">[07]<span>Learnings</span></div><div><h2>Small UX decisions shape the whole experience.</h2><p class="intro">The project reinforced the value of content hierarchy, clear navigation, returning-user patterns, and payment flows that feel native to the audience.</p></div></div></section>
-    </main>
-    <footer><strong>Neplay / Case study</strong><small>Designed by Ang Lakpa Sherpa · Kathmandu, Nepal</small></footer>
-</body>
-=======
 <!doctype html>
 <html lang="en">
   <head>
@@ -109,14 +6,25 @@
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Racing+Sans+One&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
-    <title>Ang lakpa Sherpa-Portfolio</title>
+
+    <meta
+      name="description"
+      content="Ang Lakpa Sherpa — UI/UX Designer and creative problem solver."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Racing+Sans+One&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Ang Lakpa Sherpa — Portfolio</title>
   </head>
+
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
->>>>>>> 5dafb0040b5b17132823e4cf46ff296381fd4a27
 </html>
