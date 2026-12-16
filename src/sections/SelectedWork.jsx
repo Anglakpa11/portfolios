@@ -129,7 +129,8 @@ export default function SelectedWork({ onOpenCaseStudy }) {
           {projects.map((project, idx) => {
             const tags = project.tags ? project.tags.split(',').map((t) => t.trim()) : [];
             const isCaseStudy = project.id === '01';
-            const hasExternalLink = project.link && project.link !== '#';
+            const visitHref = project.visitLink || (project.link && project.link !== '#' ? project.link : '');
+            const hasExternalLink = Boolean(visitHref);
 
             return (
               <div
@@ -192,7 +193,7 @@ export default function SelectedWork({ onOpenCaseStudy }) {
                   </button>
                   {hasExternalLink && (
                     <a
-                      href={project.link}
+                      href={visitHref}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1 text-[13px] font-medium text-white border-b border-white/40 pb-0.5 hover:text-[#6D3BFF] hover:border-[#6D3BFF] transition-colors"
@@ -282,7 +283,8 @@ export default function SelectedWork({ onOpenCaseStudy }) {
               {projects.map((project, idx) => {
                 const tags = project.tags ? project.tags.split(',').map((t) => t.trim()) : [];
                 const isCaseStudy = project.id === '01';
-                const hasExternalLink = project.link && project.link !== '#';
+                const visitHref = project.visitLink || (project.link && project.link !== '#' ? project.link : '');
+                const hasExternalLink = Boolean(visitHref);
 
                 return (
                   <article
@@ -354,7 +356,7 @@ export default function SelectedWork({ onOpenCaseStudy }) {
 
                           {hasExternalLink && (
                             <a
-                              href={project.link}
+                              href={visitHref}
                               target="_blank"
                               rel="noopener noreferrer"
                               className="inline-flex items-center gap-1.5 text-[14px] font-medium text-white border-b border-white/40 pb-0.5 hover:text-[#6D3BFF] hover:border-[#6D3BFF] transition-colors"
